@@ -9,7 +9,11 @@
 				<NuxtLink to="/">home</NuxtLink>
 			</li>
 			<li>
-				<NuxtLink to="/about">about</NuxtLink>
+				<NuxtLink to="/about">
+					<Button>
+						about
+					</Button>
+				</NuxtLink>
 			</li>
 		</ul>
 	</nav>
