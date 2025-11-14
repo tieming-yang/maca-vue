@@ -1,6 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-	modules: ["@nuxtjs/tailwindcss", "@nuxt/image", "@nuxt/eslint"],
+	modules: ["@nuxtjs/tailwindcss", "@nuxt/image", "@nuxt/eslint", "shadcn-nuxt",
+	],
 	devtools: {
 		enabled: true,
 		timeline: {
@@ -27,6 +28,17 @@ export default defineNuxtConfig({
 				indent: "tab",
 			},
 		},
+	},
+	shadcn: {
+		/**
+     * Prefix for all the imported component
+     */
+		prefix: "",
+		/**
+     * Directory that the component lives in.
+     * @default "./components/ui"
+     */
+		componentDir: "./components/ui",
 	},
 
 	tailwindcss: {

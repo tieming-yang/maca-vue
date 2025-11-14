@@ -1,9 +1,8 @@
-import { AppNavBar } from '../../.nuxt/components';
 <script lang="ts" setup>
 const route = useRoute();
 
 useHead({
-	meta: [{ property: "og:title", content: `TieMingYang - ${route.meta.title}` }],
+	meta: [{ property: "og:title", content: `Maca - ${route.meta.title}` }],
 });
 </script>
 

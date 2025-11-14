@@ -5,18 +5,18 @@ useHead({
 		return titleChunk ? `${titleChunk} %separator %siteName` : "%siteName";
 	},
 	templateParams: {
-		siteName: "TieMingYang",
+		siteName: "Maca",
 		separator: "-",
 	},
 	meta: [
-		{ name: "description", content: "My amazing site." },
+		{ name: "description", content: "Learn Japanese by Singing." },
 	],
 });
 
 useSeoMeta({
-	ogTitle: "My Amazing Site",
-	description: "This is my amazing site, let me tell you all about it.",
-	ogDescription: "This is my amazing site, let me tell you all about it.",
+	ogTitle: "Maca",
+	description: "Learn Japanese by Singing.",
+	ogDescription: "Learn Japanese by Singing.",
 	ogImage: "https://example.com/image.png",
 	twitterCard: "summary_large_image",
 });
